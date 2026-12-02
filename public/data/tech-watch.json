@@ -1,8 +1,17 @@
 {
-  "updatedAt": "2026-12-01T15:02:35.193765+00:00",
+  "updatedAt": "2026-12-02T13:40:08.696671+00:00",
   "successfulSources": 4,
   "totalSources": 5,
   "articles": [
+    {
+      "category": "Cybersécurité",
+      "title": "Incident de sécurité ciblant les contrôleurs à distance des installations de réfrigération (12 octobre 2026)",
+      "description": "Le CERT-FR a connaissance de nombreuses compromissions des controleurs à distance d'installation de réfrigération Danfoss série AK-SM, AK-SC ainsi que Copeland xweb et Dixell xweb. De manière générale l'exposition d'une…",
+      "source": "CERT-FR",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
+      "publishedAt": "Mon, 12 Oct 2026 00:00:00 +0000",
+      "id": 1
+    },
     {
       "category": "Cybersécurité",
       "title": "Multiples vulnérabilités dans Mitel MiCollab (17 novembre 2026)",
@@ -10,33 +19,24 @@
       "source": "CERT-FR",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1547/",
       "publishedAt": "Tue, 17 Nov 2026 00:00:00 +0000",
-      "id": 1
-    },
-    {
-      "category": "Cybersécurité",
-      "title": "Multiples vulnérabilités dans Postfix (24 novembre 2026)",
-      "description": "De multiples vulnérabilités ont été découvertes dans Postfix. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à la confidentialité des données.",
-      "source": "CERT-FR",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1610/",
-      "publishedAt": "Tue, 24 Nov 2026 00:00:00 +0000",
       "id": 2
     },
     {
       "category": "Cloud",
-      "title": "AWS builds new paths from idea to app for developers",
-      "description": "AWS makes it easier for developers and their coding agents to go from idea to app, with the new AWS Amplify for modern web app deployment, shared Kiro Crew for teams, AWS Emulator, Lambda Web Functions, and more.",
+      "title": "AWS builds for more ambitious agents",
+      "description": "At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control.",
       "source": "AWS News Blog",
-      "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
-      "publishedAt": "Tue, 01 Dec 2026 03:30:48 +0000",
+      "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+      "publishedAt": "Tue, 01 Dec 2026 17:52:24 +0000",
       "id": 3
     },
     {
       "category": "Cloud",
-      "title": "AWS Weekly Roundup: Local Zone in Bogotá, 30-minute Lambda timeout, and more (November 24, 2026)",
-      "description": "Some limits shape architecture more than any feature does. AWS Lambda launched in 2014 with a 60-second timeout, moved to 5 minutes in 2015 and to 15 minutes in 2018, and then stayed there for eight years. Last week the…",
+      "title": "AWS is making a higher standard of security possible",
+      "description": "At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launched AWS Assurance, and added AWS WAF and Certificate Manager features, helping security teams use…",
       "source": "AWS News Blog",
-      "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026/",
-      "publishedAt": "Tue, 24 Nov 2026 15:39:59 +0000",
+      "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+      "publishedAt": "Tue, 01 Dec 2026 16:32:44 +0000",
       "id": 4
     },
     {
@@ -59,20 +59,20 @@
     },
     {
       "category": "DevSecOps",
-      "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
-      "description": "Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now… The post Deprecating redirect…",
+      "title": "Targeted organization model rules are closing down",
+      "description": "We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12… The post Targeted…",
       "source": "GitHub Changelog",
-      "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
-      "publishedAt": "Mon, 30 Nov 2026 23:04:03 +0000",
+      "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+      "publishedAt": "Tue, 01 Dec 2026 22:10:45 +0000",
       "id": 7
     },
     {
       "category": "DevSecOps",
-      "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-      "description": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).… The post Claude Opus…",
+      "title": "Upcoming GitHub platform limits protect the customer experience",
+      "description": "Starting January 5, 2027, GitHub will introduce platform limits for key enterprise and organization capabilities. These limits are intended to help maintain platform stability, availability, and perf… The post Upcoming…",
       "source": "GitHub Changelog",
-      "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
-      "publishedAt": "Mon, 30 Nov 2026 21:12:27 +0000",
+      "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/",
+      "publishedAt": "Tue, 01 Dec 2026 21:10:28 +0000",
       "id": 8
     },
     {
