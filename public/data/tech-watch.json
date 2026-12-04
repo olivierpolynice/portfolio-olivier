@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T17:56:23.567134+00:00",
-  "successfulSources": 4,
+  "updatedAt": "2026-12-04T10:09:16.578263+00:00",
+  "successfulSources": 5,
   "totalSources": 5,
   "articles": [
     {
@@ -59,38 +59,38 @@
     },
     {
       "category": "DevSecOps",
-      "title": "SHA-256 Git repositories are now in public preview",
-      "description": "Support for Git repositories that use SHA-256 is now available in public preview on github.com and GitHub Enterprise Cloud with data residency, giving you a more secure alternative to SHA-1 for new r… The post SHA-256…",
+      "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+      "description": "CodeQL is the static analysis engine behind GitHub code scanning, which finds and remediates security issues in your code. We've recently released CodeQL 2.27.5 and 2.27.6. CodeQL 2.27.5 brings detec… The post CodeQL…",
       "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
-      "publishedAt": "Thu, 03 Dec 2026 17:11:20 +0000",
+      "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
+      "publishedAt": "Fri, 04 Dec 2026 09:57:29 +0000",
       "id": 7
     },
     {
       "category": "DevSecOps",
-      "title": "Per-model token breakdown in the AI usage REST API",
-      "description": "You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit usage endpoints return token counts: The post Per-model token breakdown in the AI usage REST…",
+      "title": "GitHub Copilot server-to-server authentication is now generally available",
+      "description": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l… The post GitHub…",
       "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
-      "publishedAt": "Wed, 02 Dec 2026 18:22:05 +0000",
+      "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+      "publishedAt": "Fri, 04 Dec 2026 01:29:34 +0000",
       "id": 8
     },
     {
       "category": "IA",
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "description": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "description": "Consultez cette publication pour découvrir les dernières informations de cette source.",
       "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "publishedAt": "Tue, 24 Nov 2026 13:07:53 +0000",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "publishedAt": "Tue, 01 Dec 2026 17:01:46 +0000",
       "id": 9
     },
     {
       "category": "IA",
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "description": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "description": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
       "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "publishedAt": "Mon, 23 Nov 2026 16:59:40 +0000",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "publishedAt": "Tue, 01 Dec 2026 16:58:29 +0000",
       "id": 10
     }
   ]
