@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:09:16.578263+00:00",
+  "updatedAt": "2026-12-04T20:30:04.822350+00:00",
   "successfulSources": 5,
   "totalSources": 5,
   "articles": [
@@ -14,11 +14,11 @@
     },
     {
       "category": "Cybersécurité",
-      "title": "Multiples vulnérabilités dans Xen (27 novembre 2026)",
-      "description": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à la confidentialité…",
+      "title": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
+      "description": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le…",
       "source": "CERT-FR",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1631/",
-      "publishedAt": "Fri, 27 Nov 2026 00:00:00 +0000",
+      "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
+      "publishedAt": "Mon, 30 Nov 2026 00:00:00 +0000",
       "id": 2
     },
     {
@@ -59,20 +59,20 @@
     },
     {
       "category": "DevSecOps",
+      "title": "Repository code coverage view is now in public preview",
+      "description": "GitHub Code Quality now has a Code coverage view for each repository, in public preview. Code coverage measures the percentage of reported source-code lines that your tests execute. In your repositor… The post…",
+      "source": "GitHub Changelog",
+      "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
+      "publishedAt": "Fri, 04 Dec 2026 18:06:45 +0000",
+      "id": 7
+    },
+    {
+      "category": "DevSecOps",
       "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
       "description": "CodeQL is the static analysis engine behind GitHub code scanning, which finds and remediates security issues in your code. We've recently released CodeQL 2.27.5 and 2.27.6. CodeQL 2.27.5 brings detec… The post CodeQL…",
       "source": "GitHub Changelog",
       "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
       "publishedAt": "Fri, 04 Dec 2026 09:57:29 +0000",
-      "id": 7
-    },
-    {
-      "category": "DevSecOps",
-      "title": "GitHub Copilot server-to-server authentication is now generally available",
-      "description": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l… The post GitHub…",
-      "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
-      "publishedAt": "Fri, 04 Dec 2026 01:29:34 +0000",
       "id": 8
     },
     {
