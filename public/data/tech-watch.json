@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09T10:25:02.455417+00:00",
-  "successfulSources": 5,
+  "updatedAt": "2026-12-10T02:38:19.760413+00:00",
+  "successfulSources": 4,
   "totalSources": 5,
   "articles": [
     {
@@ -41,21 +41,30 @@
     },
     {
       "category": "Réseaux",
-      "title": "Making sites using Cloudflare easier to find",
-      "description": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.",
+      "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+      "description": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.",
       "source": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/ai-discovery/",
-      "publishedAt": "Tue, 08 Dec 2026 19:06:08 GMT",
+      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "publishedAt": "Wed, 09 Dec 2026 20:27:24 GMT",
       "id": 5
     },
     {
       "category": "Réseaux",
-      "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
-      "description": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully…",
+      "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+      "description": "Cloudflare RUM now integrates with our tag manager Zaraz, letting you collect performance data with visitor consent, including in the European Economic Area, the UK, and Switzerland. RUM excludes these regions by…",
       "source": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "publishedAt": "Thu, 03 Dec 2026 12:13:29 GMT",
+      "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+      "publishedAt": "Wed, 09 Dec 2026 14:00:00 GMT",
       "id": 6
+    },
+    {
+      "category": "DevSecOps",
+      "title": "Severity filters for GitHub Copilot code review",
+      "description": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting. The post Severity filters for GitHub Copilot code review appeared first on The GitHub…",
+      "source": "GitHub Changelog",
+      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+      "publishedAt": "Wed, 09 Dec 2026 22:36:10 +0000",
+      "id": 7
     },
     {
       "category": "DevSecOps",
@@ -64,15 +73,6 @@
       "source": "GitHub Changelog",
       "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/",
       "publishedAt": "Tue, 08 Dec 2026 22:21:55 +0000",
-      "id": 7
-    },
-    {
-      "category": "DevSecOps",
-      "title": "Dependabot alerts now pause on inactive repositories",
-      "description": "GitHub now turns off Dependabot alerts on most repositories with no activity in the past year. Their existing alerts are archived, not deleted, and you can restore them at any time. With vulnerabilit… The post…",
-      "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
-      "publishedAt": "Tue, 08 Dec 2026 21:56:45 +0000",
       "id": 8
     },
     {
