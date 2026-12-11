@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T19:21:11.921772+00:00",
-  "successfulSources": 4,
+  "updatedAt": "2026-12-11T10:00:32.080724+00:00",
+  "successfulSources": 5,
   "totalSources": 5,
   "articles": [
     {
@@ -59,38 +59,38 @@
     },
     {
       "category": "DevSecOps",
-      "title": "Issue artifacts are now generally available",
-      "description": "Issue artifacts are now generally available, giving you a place to attach agent-generated outputs and other important context directly to an issue. By keeping plans, research, links, and visualizatio… The post Issue…",
+      "title": "Issue statuses and repository boards preview improvements",
+      "description": "Since launching the public preview of issue statuses and repository boards, we've made several improvements based on your feedback. The post Issue statuses and repository boards preview improvements appeared first on…",
       "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
-      "publishedAt": "Thu, 10 Dec 2026 18:37:50 +0000",
+      "url": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/",
+      "publishedAt": "Thu, 10 Dec 2026 19:43:04 +0000",
       "id": 7
     },
     {
       "category": "DevSecOps",
-      "title": "View and remove organization access to your npm packages",
-      "description": "You can now view and remove organization access from a new Organizations section in your package settings on npmjs.com. This section is available if you maintain an npm package and have access grante… The post View and…",
+      "title": "Programmatic tool calling in GitHub Copilot",
+      "description": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot…",
       "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/",
-      "publishedAt": "Thu, 10 Dec 2026 17:57:14 +0000",
+      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+      "publishedAt": "Thu, 10 Dec 2026 19:34:24 +0000",
       "id": 8
     },
     {
       "category": "IA",
-      "title": "Nano Banana 3 brings precise creative control to your images",
+      "title": "Accurate, robust transcription for real-world audio",
       "description": "Consultez cette publication pour découvrir les dernières informations de cette source.",
       "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "publishedAt": "Tue, 08 Dec 2026 14:20:38 +0000",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "publishedAt": "Thu, 10 Dec 2026 17:06:40 +0000",
       "id": 9
     },
     {
       "category": "IA",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "description": "Consultez cette publication pour découvrir les dernières informations de cette source.",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "description": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
       "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "publishedAt": "Tue, 01 Dec 2026 17:01:46 +0000",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "publishedAt": "Thu, 10 Dec 2026 13:59:25 +0000",
       "id": 10
     }
   ]
