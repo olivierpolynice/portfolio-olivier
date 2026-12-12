@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T05:28:25.711202+00:00",
-  "successfulSources": 4,
+  "updatedAt": "2026-12-12T23:49:50.303944+00:00",
+  "successfulSources": 5,
   "totalSources": 5,
   "articles": [
     {
@@ -59,21 +59,30 @@
     },
     {
       "category": "DevSecOps",
+      "title": "Decision models in GitHub Copilot",
+      "description": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog .",
+      "source": "GitHub Changelog",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "publishedAt": "Sat, 12 Dec 2026 20:14:56 +0000",
+      "id": 7
+    },
+    {
+      "category": "DevSecOps",
       "title": "GPT-6.3 Astra in GitHub Copilot",
       "description": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol… The post GPT-6.3…",
       "source": "GitHub Changelog",
       "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
       "publishedAt": "Sat, 12 Dec 2026 00:36:06 +0000",
-      "id": 7
+      "id": 8
     },
     {
-      "category": "DevSecOps",
-      "title": "Improvements to GitHub Copilot usage reporting",
-      "description": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co… The post…",
-      "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
-      "publishedAt": "Sat, 12 Dec 2026 00:11:13 +0000",
-      "id": 8
+      "category": "IA",
+      "title": "Easing power grid congestion",
+      "description": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "publishedAt": "Fri, 11 Dec 2026 14:59:34 +0000",
+      "id": 9
     },
     {
       "category": "IA",
@@ -82,15 +91,6 @@
       "source": "Google DeepMind",
       "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
       "publishedAt": "Thu, 10 Dec 2026 17:06:40 +0000",
-      "id": 9
-    },
-    {
-      "category": "IA",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "description": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "publishedAt": "Thu, 10 Dec 2026 13:59:25 +0000",
       "id": 10
     }
   ]
