@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-11T10:00:32.080724+00:00",
-  "successfulSources": 5,
+  "updatedAt": "2026-12-12T05:28:25.711202+00:00",
+  "successfulSources": 4,
   "totalSources": 5,
   "articles": [
     {
       "category": "Cybersécurité",
-      "title": "Vulnérabilité dans Microsoft Windows (08 décembre 2026)",
-      "description": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une élévation de privilèges.",
+      "title": "Multiples vulnérabilités dans les produits Mitel (19 novembre 2026)",
+      "description": "De multiples vulnérabilités ont été découvertes dans les produits Mitel. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une…",
       "source": "CERT-FR",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1690/",
-      "publishedAt": "Tue, 08 Dec 2026 00:00:00 +0000",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1569/",
+      "publishedAt": "Thu, 19 Nov 2026 00:00:00 +0000",
       "id": 1
     },
     {
       "category": "Cybersécurité",
-      "title": "Multiples vulnérabilités dans les produits Schneider Electric (08 décembre 2026)",
-      "description": "De multiples vulnérabilités ont été découvertes dans les produits Schneider Electric. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "title": "Multiples vulnérabilités dans Microsoft Azure (09 décembre 2026)",
+      "description": "De multiples vulnérabilités ont été découvertes dans Microsoft Azure. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de…",
       "source": "CERT-FR",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
-      "publishedAt": "Tue, 08 Dec 2026 00:00:00 +0000",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1701/",
+      "publishedAt": "Wed, 09 Dec 2026 00:00:00 +0000",
       "id": 2
     },
     {
@@ -41,38 +41,38 @@
     },
     {
       "category": "Réseaux",
-      "title": "What we learned from scaling Git to 40 million repos in 3 months",
-      "description": "Cloudflare Artifacts is now Generally Available (GA) and on the free tier. Here's what we learned from scaling it to more than 40 million repos.",
+      "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+      "description": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your…",
       "source": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
-      "publishedAt": "Thu, 10 Dec 2026 14:02:57 GMT",
+      "url": "https://blog.cloudflare.com/pq-your-domain/",
+      "publishedAt": "Fri, 11 Dec 2026 15:59:41 GMT",
       "id": 5
     },
     {
       "category": "Réseaux",
-      "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
-      "description": "Most tools find cloud misconfigurations after they're live. Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect.",
+      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "description": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and…",
       "source": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
-      "publishedAt": "Thu, 10 Dec 2026 14:00:00 GMT",
+      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+      "publishedAt": "Fri, 11 Dec 2026 14:00:00 GMT",
       "id": 6
     },
     {
       "category": "DevSecOps",
-      "title": "Issue statuses and repository boards preview improvements",
-      "description": "Since launching the public preview of issue statuses and repository boards, we've made several improvements based on your feedback. The post Issue statuses and repository boards preview improvements appeared first on…",
+      "title": "GPT-6.3 Astra in GitHub Copilot",
+      "description": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol… The post GPT-6.3…",
       "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/",
-      "publishedAt": "Thu, 10 Dec 2026 19:43:04 +0000",
+      "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+      "publishedAt": "Sat, 12 Dec 2026 00:36:06 +0000",
       "id": 7
     },
     {
       "category": "DevSecOps",
-      "title": "Programmatic tool calling in GitHub Copilot",
-      "description": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot…",
+      "title": "Improvements to GitHub Copilot usage reporting",
+      "description": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co… The post…",
       "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
-      "publishedAt": "Thu, 10 Dec 2026 19:34:24 +0000",
+      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+      "publishedAt": "Sat, 12 Dec 2026 00:11:13 +0000",
       "id": 8
     },
     {
