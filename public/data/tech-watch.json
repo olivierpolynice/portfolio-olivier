@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T06:11:11.094126+00:00",
-  "successfulSources": 5,
+  "updatedAt": "2026-12-15T04:41:40.798279+00:00",
+  "successfulSources": 4,
   "totalSources": 5,
   "articles": [
     {
@@ -14,12 +14,21 @@
     },
     {
       "category": "Cybersécurité",
-      "title": "Multiples vulnérabilités dans Microsoft Azure (09 décembre 2026)",
-      "description": "De multiples vulnérabilités ont été découvertes dans Microsoft Azure. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de…",
+      "title": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
+      "description": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un…",
       "source": "CERT-FR",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1701/",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1702/",
       "publishedAt": "Wed, 09 Dec 2026 00:00:00 +0000",
       "id": 2
+    },
+    {
+      "category": "Cloud",
+      "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
+      "description": "Analyze costs across AWS Organizations, ask natural language questions about resource-level cost data in Billing and Cost Management Data Hub, and let engineers check costs from AWS Ops Agent.",
+      "source": "AWS News Blog",
+      "url": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
+      "publishedAt": "Mon, 14 Dec 2026 16:30:02 +0000",
+      "id": 3
     },
     {
       "category": "Cloud",
@@ -28,51 +37,42 @@
       "source": "AWS News Blog",
       "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
       "publishedAt": "Wed, 02 Dec 2026 16:31:02 +0000",
-      "id": 3
-    },
-    {
-      "category": "Cloud",
-      "title": "AWS builds for more ambitious agents",
-      "description": "At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control.",
-      "source": "AWS News Blog",
-      "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
-      "publishedAt": "Tue, 01 Dec 2026 17:52:24 +0000",
       "id": 4
     },
     {
       "category": "Réseaux",
-      "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
-      "description": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your…",
+      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+      "description": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
       "source": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/pq-your-domain/",
-      "publishedAt": "Fri, 11 Dec 2026 15:59:41 GMT",
+      "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+      "publishedAt": "Mon, 14 Dec 2026 17:16:25 GMT",
       "id": 5
     },
     {
       "category": "Réseaux",
-      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
-      "description": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and…",
+      "title": "Programmable Flow Protection is now generally available",
+      "description": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media,…",
       "source": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
-      "publishedAt": "Fri, 11 Dec 2026 14:00:00 GMT",
+      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+      "publishedAt": "Mon, 14 Dec 2026 14:00:00 GMT",
       "id": 6
     },
     {
       "category": "DevSecOps",
-      "title": "Decision models in GitHub Copilot",
-      "description": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog .",
+      "title": "npm to end direct publishing with bypass-2FA tokens",
+      "description": "npm is targeting February 28, 2027, to end direct publishing with granular access tokens (GATs) that bypass two-factor authentication (2FA). When the change takes effect, npm will automatically expir… The post npm to…",
       "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
-      "publishedAt": "Sat, 12 Dec 2026 20:14:56 +0000",
+      "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/",
+      "publishedAt": "Mon, 14 Dec 2026 20:10:38 +0000",
       "id": 7
     },
     {
       "category": "DevSecOps",
-      "title": "GPT-6.3 Astra in GitHub Copilot",
-      "description": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol… The post GPT-6.3…",
+      "title": "Package firewall now supports Python packages",
+      "description": "GitHub package firewall now checks Python packages pulled from PyPI against your enterprise's policy, extending the protection that previously covered only npm packages. The post Package firewall now supports Python…",
       "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
-      "publishedAt": "Sat, 12 Dec 2026 00:36:06 +0000",
+      "url": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/",
+      "publishedAt": "Mon, 14 Dec 2026 18:23:16 +0000",
       "id": 8
     },
     {
