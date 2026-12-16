@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T03:33:14.464335+00:00",
+  "updatedAt": "2026-12-16T15:10:21.544837+00:00",
   "successfulSources": 5,
   "totalSources": 5,
   "articles": [
@@ -14,10 +14,10 @@
     },
     {
       "category": "Cybersécurité",
-      "title": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
-      "description": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un…",
+      "title": "Vulnérabilité dans les produits Belden (09 décembre 2026)",
+      "description": "Une vulnérabilité a été découverte dans les produits Belden. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
       "source": "CERT-FR",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1702/",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1706/",
       "publishedAt": "Wed, 09 Dec 2026 00:00:00 +0000",
       "id": 2
     },
@@ -41,38 +41,38 @@
     },
     {
       "category": "Réseaux",
-      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
-      "description": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
+      "title": "A year in milliseconds: 2026 Radar Year in Review",
+      "description": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
       "source": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
-      "publishedAt": "Mon, 14 Dec 2026 17:16:25 GMT",
+      "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+      "publishedAt": "Wed, 16 Dec 2026 14:01:07 GMT",
       "id": 5
     },
     {
       "category": "Réseaux",
-      "title": "Programmable Flow Protection is now generally available",
-      "description": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media,…",
+      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+      "description": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
       "source": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
-      "publishedAt": "Mon, 14 Dec 2026 14:00:00 GMT",
+      "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+      "publishedAt": "Wed, 16 Dec 2026 14:00:00 GMT",
       "id": 6
     },
     {
       "category": "DevSecOps",
-      "title": "Secret scanning adds detectors for Datadog and Siemens",
-      "description": "Secret scanning now alerts you when it detects Datadog v2 application keys or Siemens code tokens in your repositories. The post Secret scanning adds detectors for Datadog and Siemens appeared first on The GitHub Blog .",
+      "title": "Download GitHub Enterprise Server licenses with the REST API",
+      "description": "GitHub Enterprise owners can now download the latest metered GitHub Enterprise Server license through the REST API. This lets you automate license retrieval without visiting the website or supplying… The post Download…",
       "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/",
-      "publishedAt": "Wed, 16 Dec 2026 02:20:04 +0000",
+      "url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga/",
+      "publishedAt": "Wed, 16 Dec 2026 14:49:35 +0000",
       "id": 7
     },
     {
       "category": "DevSecOps",
-      "title": "On-demand secret scanning expands to VS Code Chat",
-      "description": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in… The post On-demand…",
+      "title": "Weekly scheduled AI scans for repositories",
+      "description": "You can now schedule AI Scan for repositories to run weekly on the default branch, so you can keep scans running without manually starting each one. Weekly scans can be enabled in repository settings… The post Weekly…",
       "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
-      "publishedAt": "Wed, 16 Dec 2026 02:12:13 +0000",
+      "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
+      "publishedAt": "Wed, 16 Dec 2026 11:50:25 +0000",
       "id": 8
     },
     {
