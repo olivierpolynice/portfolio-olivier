@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-15T04:41:40.798279+00:00",
-  "successfulSources": 4,
+  "updatedAt": "2026-12-16T03:33:14.464335+00:00",
+  "successfulSources": 5,
   "totalSources": 5,
   "articles": [
     {
@@ -59,38 +59,38 @@
     },
     {
       "category": "DevSecOps",
-      "title": "npm to end direct publishing with bypass-2FA tokens",
-      "description": "npm is targeting February 28, 2027, to end direct publishing with granular access tokens (GATs) that bypass two-factor authentication (2FA). When the change takes effect, npm will automatically expir… The post npm to…",
+      "title": "Secret scanning adds detectors for Datadog and Siemens",
+      "description": "Secret scanning now alerts you when it detects Datadog v2 application keys or Siemens code tokens in your repositories. The post Secret scanning adds detectors for Datadog and Siemens appeared first on The GitHub Blog .",
       "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/",
-      "publishedAt": "Mon, 14 Dec 2026 20:10:38 +0000",
+      "url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/",
+      "publishedAt": "Wed, 16 Dec 2026 02:20:04 +0000",
       "id": 7
     },
     {
       "category": "DevSecOps",
-      "title": "Package firewall now supports Python packages",
-      "description": "GitHub package firewall now checks Python packages pulled from PyPI against your enterprise's policy, extending the protection that previously covered only npm packages. The post Package firewall now supports Python…",
+      "title": "On-demand secret scanning expands to VS Code Chat",
+      "description": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in… The post On-demand…",
       "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/",
-      "publishedAt": "Mon, 14 Dec 2026 18:23:16 +0000",
+      "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+      "publishedAt": "Wed, 16 Dec 2026 02:12:13 +0000",
       "id": 8
     },
     {
       "category": "IA",
-      "title": "Easing power grid congestion",
-      "description": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "description": "Consultez cette publication pour découvrir les dernières informations de cette source.",
       "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "publishedAt": "Fri, 11 Dec 2026 14:59:34 +0000",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "publishedAt": "Tue, 15 Dec 2026 18:01:30 +0000",
       "id": 9
     },
     {
       "category": "IA",
-      "title": "Accurate, robust transcription for real-world audio",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
       "description": "Consultez cette publication pour découvrir les dernières informations de cette source.",
       "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "publishedAt": "Thu, 10 Dec 2026 17:06:40 +0000",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "publishedAt": "Tue, 15 Dec 2026 17:53:30 +0000",
       "id": 10
     }
   ]
