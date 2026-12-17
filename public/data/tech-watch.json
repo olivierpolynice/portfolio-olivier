@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T22:56:55.513536+00:00",
-  "successfulSources": 4,
+  "updatedAt": "2026-12-17T05:09:09.954001+00:00",
+  "successfulSources": 5,
   "totalSources": 5,
   "articles": [
     {
@@ -59,38 +59,38 @@
     },
     {
       "category": "DevSecOps",
+      "title": "GitHub Copilot is now generally available in Xcode",
+      "description": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int… The post GitHub…",
+      "source": "GitHub Changelog",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+      "publishedAt": "Thu, 17 Dec 2026 01:09:56 +0000",
+      "id": 7
+    },
+    {
+      "category": "DevSecOps",
       "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
       "description": "Starting with GitHub CLI 2.108, when you sign in with gh auth login through the OAuth device flow in your browser, GitHub CLI will request short-lived OAuth access tokens by default. Since October, y… The post GitHub…",
       "source": "GitHub Changelog",
       "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
       "publishedAt": "Wed, 16 Dec 2026 21:58:26 +0000",
-      "id": 7
-    },
-    {
-      "category": "DevSecOps",
-      "title": "Enterprise teams now support up to 15,000 members",
-      "description": "You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams. On GitHub Enterprise Cloud, the default limit has tripled from 5,00… The post…",
-      "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
-      "publishedAt": "Wed, 16 Dec 2026 21:24:56 +0000",
       "id": 8
     },
     {
       "category": "IA",
-      "title": "Lyria 4: Evolving music generation into co-production",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "description": "Consultez cette publication pour découvrir les dernières informations de cette source.",
       "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "publishedAt": "Tue, 15 Dec 2026 18:01:30 +0000",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "publishedAt": "Wed, 16 Dec 2026 20:03:38 +0000",
       "id": 9
     },
     {
       "category": "IA",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
       "description": "Consultez cette publication pour découvrir les dernières informations de cette source.",
       "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "publishedAt": "Tue, 15 Dec 2026 17:53:30 +0000",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "publishedAt": "Wed, 16 Dec 2026 16:00:35 +0000",
       "id": 10
     }
   ]
