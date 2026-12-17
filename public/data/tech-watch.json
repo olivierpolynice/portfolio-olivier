@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:56:35.373913+00:00",
+  "updatedAt": "2026-12-17T20:23:50.455606+00:00",
   "successfulSources": 5,
   "totalSources": 5,
   "articles": [
@@ -59,20 +59,20 @@
     },
     {
       "category": "DevSecOps",
-      "title": "GitHub Copilot is now generally available in Xcode",
-      "description": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int… The post GitHub…",
+      "title": "Customize GitHub Copilot in the cloud with dotfiles",
+      "description": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi… The post Customize…",
       "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
-      "publishedAt": "Thu, 17 Dec 2026 01:09:56 +0000",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+      "publishedAt": "Thu, 17 Dec 2026 17:45:23 +0000",
       "id": 7
     },
     {
       "category": "DevSecOps",
-      "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
-      "description": "Starting with GitHub CLI 2.108, when you sign in with gh auth login through the OAuth device flow in your browser, GitHub CLI will request short-lived OAuth access tokens by default. Since October, y… The post GitHub…",
+      "title": "Secret risk assessments now show enterprise public leaks",
+      "description": "You can now see how many secrets GitHub public monitoring has attributed to your enterprise in a secret risk assessment, even if your enterprise doesn't have GitHub Secret Protection. This feature is… The post Secret…",
       "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
-      "publishedAt": "Wed, 16 Dec 2026 21:58:26 +0000",
+      "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/",
+      "publishedAt": "Thu, 17 Dec 2026 16:46:51 +0000",
       "id": 8
     },
     {
