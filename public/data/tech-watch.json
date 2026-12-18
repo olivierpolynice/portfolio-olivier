@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T20:23:50.455606+00:00",
+  "updatedAt": "2026-12-18T04:36:31.699917+00:00",
   "successfulSources": 5,
   "totalSources": 5,
   "articles": [
@@ -59,20 +59,20 @@
     },
     {
       "category": "DevSecOps",
-      "title": "Customize GitHub Copilot in the cloud with dotfiles",
-      "description": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi… The post Customize…",
+      "title": "Corrected VS Code agent counts in Copilot usage metrics",
+      "description": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has. The post Corrected VS Code agent…",
       "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
-      "publishedAt": "Thu, 17 Dec 2026 17:45:23 +0000",
+      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+      "publishedAt": "Fri, 18 Dec 2026 00:58:37 +0000",
       "id": 7
     },
     {
       "category": "DevSecOps",
-      "title": "Secret risk assessments now show enterprise public leaks",
-      "description": "You can now see how many secrets GitHub public monitoring has attributed to your enterprise in a secret risk assessment, even if your enterprise doesn't have GitHub Secret Protection. This feature is… The post Secret…",
+      "title": "GitHub Copilot app versions now available in the usage metrics API",
+      "description": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. The post GitHub Copilot app versions now available in the usage metrics API appeared first on The GitHub…",
       "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/",
-      "publishedAt": "Thu, 17 Dec 2026 16:46:51 +0000",
+      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+      "publishedAt": "Fri, 18 Dec 2026 00:46:43 +0000",
       "id": 8
     },
     {
