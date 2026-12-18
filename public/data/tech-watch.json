@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T04:36:31.699917+00:00",
-  "successfulSources": 5,
+  "updatedAt": "2026-12-18T14:47:00.460264+00:00",
+  "successfulSources": 4,
   "totalSources": 5,
   "articles": [
     {
@@ -59,20 +59,20 @@
     },
     {
       "category": "DevSecOps",
-      "title": "Corrected VS Code agent counts in Copilot usage metrics",
-      "description": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has. The post Corrected VS Code agent…",
+      "title": "AI Scan adds alerts for weak and classical cryptography",
+      "description": "You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC). The post AI Scan adds alerts for weak and classical cryptography…",
       "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
-      "publishedAt": "Fri, 18 Dec 2026 00:58:37 +0000",
+      "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
+      "publishedAt": "Fri, 18 Dec 2026 13:37:18 +0000",
       "id": 7
     },
     {
       "category": "DevSecOps",
-      "title": "GitHub Copilot app versions now available in the usage metrics API",
-      "description": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. The post GitHub Copilot app versions now available in the usage metrics API appeared first on The GitHub…",
+      "title": "Separate policy for Copilot in GitHub Mobile",
+      "description": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available. The post Separate policy for Copilot in GitHub Mobile appeared first on The…",
       "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
-      "publishedAt": "Fri, 18 Dec 2026 00:46:43 +0000",
+      "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+      "publishedAt": "Fri, 18 Dec 2026 13:32:36 +0000",
       "id": 8
     },
     {
