@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T04:43:35.522885+00:00",
-  "successfulSources": 5,
+  "updatedAt": "2026-12-21T17:41:39.095267+00:00",
+  "successfulSources": 4,
   "totalSources": 5,
   "articles": [
     {
@@ -41,38 +41,38 @@
     },
     {
       "category": "Réseaux",
+      "title": "Introducing global rate limiting",
+      "description": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without…",
+      "source": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/global-rate-limiting/",
+      "publishedAt": "Mon, 21 Dec 2026 14:00:00 GMT",
+      "id": 5
+    },
+    {
+      "category": "Réseaux",
       "title": "Observing BGP during an RPKI outage",
       "description": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for…",
       "source": "Cloudflare Blog",
       "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
       "publishedAt": "Fri, 18 Dec 2026 16:45:08 GMT",
-      "id": 5
-    },
-    {
-      "category": "Réseaux",
-      "title": "A year in milliseconds: 2026 Radar Year in Review",
-      "description": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
-      "source": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
-      "publishedAt": "Wed, 16 Dec 2026 14:01:07 GMT",
       "id": 6
     },
     {
       "category": "DevSecOps",
-      "title": "GitHub Copilot models deprecated on December 18, 2026",
-      "description": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot…",
+      "title": "GPT-Ada is now in private preview for GitHub Copilot",
+      "description": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers. The post GPT-Ada is now in private preview for GitHub Copilot appeared first on The GitHub Blog .",
       "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
-      "publishedAt": "Fri, 18 Dec 2026 19:18:01 +0000",
+      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+      "publishedAt": "Mon, 21 Dec 2026 14:43:59 +0000",
       "id": 7
     },
     {
       "category": "DevSecOps",
-      "title": "GitHub Apps now trust Actions workflows as credentials",
-      "description": "As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can… The post GitHub…",
+      "title": "Code scanning webhook for completed SARIF uploads",
+      "description": "You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it… The post Code…",
       "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
-      "publishedAt": "Fri, 18 Dec 2026 19:13:01 +0000",
+      "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
+      "publishedAt": "Mon, 21 Dec 2026 08:46:08 +0000",
       "id": 8
     },
     {
