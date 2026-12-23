@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T11:15:33.618764+00:00",
-  "successfulSources": 5,
+  "updatedAt": "2026-12-23T18:49:05.219502+00:00",
+  "successfulSources": 4,
   "totalSources": 5,
   "articles": [
     {
@@ -59,20 +59,20 @@
     },
     {
       "category": "DevSecOps",
+      "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+      "description": "This update expands secret scanning's detection coverage: The post Secret scanning adds CrowdStrike and GoDaddy detectors appeared first on The GitHub Blog .",
+      "source": "GitHub Changelog",
+      "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
+      "publishedAt": "Wed, 23 Dec 2026 18:35:45 +0000",
+      "id": 7
+    },
+    {
+      "category": "DevSecOps",
       "title": "Secret scanning adds a detector for Confluent",
       "description": "This update expands secret scanning's detection coverage: The post Secret scanning adds a detector for Confluent appeared first on The GitHub Blog .",
       "source": "GitHub Changelog",
       "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
       "publishedAt": "Tue, 22 Dec 2026 17:07:53 +0000",
-      "id": 7
-    },
-    {
-      "category": "DevSecOps",
-      "title": "Public monitoring adds alerts for generic patterns",
-      "description": "In your enterprise’s \"Public monitoring\" view, you can now see alerts for secrets that aren’t tied to a specific provider, such as private keys and database connection strings. The post Public monitoring adds alerts for…",
-      "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
-      "publishedAt": "Tue, 22 Dec 2026 17:03:34 +0000",
       "id": 8
     },
     {
