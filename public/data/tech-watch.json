@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T18:27:58.757580+00:00",
+  "updatedAt": "2026-12-24T23:58:45.295422+00:00",
   "successfulSources": 4,
   "totalSources": 5,
   "articles": [
@@ -59,20 +59,20 @@
     },
     {
       "category": "DevSecOps",
+      "title": "Automations cron trigger and more in Copilot for JetBrains",
+      "description": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post…",
+      "source": "GitHub Changelog",
+      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "publishedAt": "Thu, 24 Dec 2026 19:35:18 +0000",
+      "id": 7
+    },
+    {
+      "category": "DevSecOps",
       "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
       "description": "This update expands secret scanning's detection coverage: The post Secret scanning adds CrowdStrike and GoDaddy detectors appeared first on The GitHub Blog .",
       "source": "GitHub Changelog",
       "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
       "publishedAt": "Wed, 23 Dec 2026 18:35:45 +0000",
-      "id": 7
-    },
-    {
-      "category": "DevSecOps",
-      "title": "Secret scanning adds a detector for Confluent",
-      "description": "This update expands secret scanning's detection coverage: The post Secret scanning adds a detector for Confluent appeared first on The GitHub Blog .",
-      "source": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
-      "publishedAt": "Tue, 22 Dec 2026 17:07:53 +0000",
       "id": 8
     },
     {
